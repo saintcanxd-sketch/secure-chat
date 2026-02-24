@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Secure Chat (Demo)</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 12px; }
+      #log { border: 1px solid #ddd; border-radius: 10px; padding: 12px; height: 360px; overflow: auto; }
+      .row { display: flex; gap: 8px; margin-top: 10px; }
+      input, button { padding: 10px; border-radius: 10px; border: 1px solid #ddd; }
+      input { flex: 1; }
+      .sys { opacity: 0.7; font-style: italic; }
+      .msg { margin: 6px 0; }
+      .from { font-weight: 600; }
+      .ts { opacity: 0.6; font-size: 12px; margin-left: 6px; }
+    </style>
+  </head>
+  <body>
+    <h2>Secure Chat (Demo)</h2>
+
+    <div class="row">
+      <input id="username" placeholder="username" />
+      <input id="room" placeholder="room (məs: friends)" />
+      <button id="joinBtn">Join</button>
+    </div>
+
+    <div id="log" aria-live="polite"></div>
+
+    <div class="row">
+      <input id="text" placeholder="mesaj..." />
+      <button id="sendBtn">Send</button>
+    </div>
+
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
