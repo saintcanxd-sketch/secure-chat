@@ -5,7 +5,7 @@ const usernameEl = document.getElementById('username');
 const roomEl = document.getElementById('room');
 const textEl = document.getElementById('text');
 
-const socket = io('http://localhost:3000', { withCredentials: true });
+const socket = io('https://secure-chat-xvhx.onrender.com', { withCredentials: true });
 
 let currentRoom = null;
 
